@@ -1,5 +1,4 @@
-# LibroAI-App-UX-Design
-Interactive mobile app prototype for an AI-driven literature platform.
+
 # LibroAI | Mobile App UX/UI Design
 
 LibroAI is a high-fidelity mobile application prototype designed to enhance the reading experience through artificial intelligence. This project focuses on user-centric design, seamless onboarding, and intuitive navigation.
