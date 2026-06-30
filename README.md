@@ -12,4 +12,4 @@ You can view and interact with the full design here:
 - **Interactions:** Smart Animate, Component States, and Dynamic Overlays.
 
 ## 📱 Screenshots
-*(Tip: Take a few screenshots of your best Figma frames and upload them to this repository, then link them here!)*
+
