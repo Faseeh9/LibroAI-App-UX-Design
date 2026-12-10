@@ -13,3 +13,4 @@ You can view and interact with the full design here:
 
 ## 📱 Screenshots
 
+<img width="6189" height="3620" alt="Screens" src="https://github.com/user-attachments/assets/cad061bb-77cc-4b45-8d9b-094481ac2add" />
